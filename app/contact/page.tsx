@@ -37,8 +37,8 @@ export default function Contact() {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
         {/* Contact Form */}
         <div className="space-y-6">
-          <div className="p-8 bg-gradient-to-br from-yellow-400/5 to-transparent border border-yellow-400/20 rounded-xl">
-            <h2 className="text-2xl font-bold text-yellow-400 mb-6">
+          <div className="p-8 bg-gradient-to-br from-[#ff6b47]/5 to-transparent border border-[#ff6b47]/20 rounded-xl">
+            <h2 className="text-2xl font-bold text-[#ff6b47] mb-6">
               Send a Message
             </h2>
             <form onSubmit={handleSubmit} className="space-y-4">
@@ -56,7 +56,7 @@ export default function Contact() {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 bg-black/50 border border-yellow-400/30 rounded-lg focus:border-yellow-400 focus:outline-none focus:ring-2 focus:ring-yellow-400/20 text-white transition-all"
+                  className="w-full px-4 py-3 bg-black/50 border border-[#ff6b47]/30 rounded-lg focus:border-[#ff6b47] focus:outline-none focus:ring-2 focus:ring-[#ff6b47]/20 text-white transition-all"
                   placeholder="Your name"
                 />
               </div>
@@ -75,7 +75,7 @@ export default function Contact() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 bg-black/50 border border-yellow-400/30 rounded-lg focus:border-yellow-400 focus:outline-none focus:ring-2 focus:ring-yellow-400/20 text-white transition-all"
+                  className="w-full px-4 py-3 bg-black/50 border border-[#ff6b47]/30 rounded-lg focus:border-[#ff6b47] focus:outline-none focus:ring-2 focus:ring-[#ff6b47]/20 text-white transition-all"
                   placeholder="your.email@example.com"
                 />
               </div>
@@ -94,14 +94,14 @@ export default function Contact() {
                   onChange={handleChange}
                   required
                   rows={6}
-                  className="w-full px-4 py-3 bg-black/50 border border-yellow-400/30 rounded-lg focus:border-yellow-400 focus:outline-none focus:ring-2 focus:ring-yellow-400/20 text-white transition-all resize-none"
+                  className="w-full px-4 py-3 bg-black/50 border border-[#ff6b47]/30 rounded-lg focus:border-[#ff6b47] focus:outline-none focus:ring-2 focus:ring-[#ff6b47]/20 text-white transition-all resize-none"
                   placeholder="Tell me about your project..."
                 />
               </div>
 
               <button
                 type="submit"
-                className="w-full px-6 py-3 bg-yellow-400 text-black font-semibold rounded-lg hover:bg-yellow-300 transform hover:scale-[1.02] transition-all duration-300 shadow-lg hover:shadow-yellow-400/50"
+                className="w-full px-6 py-3 bg-[#ff6b47] text-black font-semibold rounded-lg hover:bg-[#ff8566] transform hover:scale-[1.02] transition-all duration-300 shadow-lg hover:shadow-[#ff6b47]/50"
               >
                 Send Message
               </button>
@@ -111,7 +111,7 @@ export default function Contact() {
 
         {/* Contact Info */}
         <div className="space-y-6">
-          <div className="relative h-64 rounded-xl overflow-hidden border border-yellow-400/20">
+          <div className="relative h-64 rounded-xl overflow-hidden border border-[#ff6b47]/20">
             <Image
               src="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=800&q=80"
               alt="Contact"
@@ -122,18 +122,18 @@ export default function Contact() {
           </div>
 
           <div className="space-y-4">
-            <h2 className="text-2xl font-bold text-yellow-400">
+            <h2 className="text-2xl font-bold text-[#ff6b47]">
               Contact Information
             </h2>
 
             <div className="space-y-4">
               <a
                 href="mailto:amisha_r@ce.iitr.ac.in"
-                className="flex items-center gap-4 p-4 bg-gradient-to-r from-yellow-400/10 to-transparent border border-yellow-400/20 rounded-lg hover:border-yellow-400/50 hover:from-yellow-400/20 transition-all group"
+                className="flex items-center gap-4 p-4 bg-gradient-to-r from-[#ff6b47]/10 to-transparent border border-[#ff6b47]/20 rounded-lg hover:border-[#ff6b47]/50 hover:from-[#ff6b47]/20 transition-all group"
               >
-                <div className="w-12 h-12 bg-yellow-400/20 rounded-lg flex items-center justify-center group-hover:bg-yellow-400/30 transition-colors">
+                <div className="w-12 h-12 bg-[#ff6b47]/20 rounded-lg flex items-center justify-center group-hover:bg-[#ff6b47]/30 transition-colors">
                   <svg
-                    className="w-6 h-6 text-yellow-400"
+                    className="w-6 h-6 text-[#ff6b47]"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -148,7 +148,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <div className="text-sm text-gray-400">Email</div>
-                  <div className="text-yellow-400">amisha_r@ce.iitr.ac.in</div>
+                  <div className="text-[#ff6b47]">amisha_r@ce.iitr.ac.in</div>
                 </div>
               </a>
 
@@ -156,11 +156,11 @@ export default function Contact() {
                 href="https://github.com/amishar-jpg"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-4 p-4 bg-gradient-to-r from-yellow-400/10 to-transparent border border-yellow-400/20 rounded-lg hover:border-yellow-400/50 hover:from-yellow-400/20 transition-all group"
+                className="flex items-center gap-4 p-4 bg-gradient-to-r from-[#ff6b47]/10 to-transparent border border-[#ff6b47]/20 rounded-lg hover:border-[#ff6b47]/50 hover:from-[#ff6b47]/20 transition-all group"
               >
-                <div className="w-12 h-12 bg-yellow-400/20 rounded-lg flex items-center justify-center group-hover:bg-yellow-400/30 transition-colors">
+                <div className="w-12 h-12 bg-[#ff6b47]/20 rounded-lg flex items-center justify-center group-hover:bg-[#ff6b47]/30 transition-colors">
                   <svg
-                    className="w-6 h-6 text-yellow-400"
+                    className="w-6 h-6 text-[#ff6b47]"
                     fill="currentColor"
                     viewBox="0 0 24 24"
                   >
@@ -169,7 +169,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <div className="text-sm text-gray-400">GitHub</div>
-                  <div className="text-yellow-400">github.com/amishar-jpg</div>
+                  <div className="text-[#ff6b47]">github.com/amishar-jpg</div>
                 </div>
               </a>
 
@@ -177,11 +177,11 @@ export default function Contact() {
                 href="https://linkedin.com/in/amisha-ranjan-41816028b"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-4 p-4 bg-gradient-to-r from-yellow-400/10 to-transparent border border-yellow-400/20 rounded-lg hover:border-yellow-400/50 hover:from-yellow-400/20 transition-all group"
+                className="flex items-center gap-4 p-4 bg-gradient-to-r from-[#ff6b47]/10 to-transparent border border-[#ff6b47]/20 rounded-lg hover:border-[#ff6b47]/50 hover:from-[#ff6b47]/20 transition-all group"
               >
-                <div className="w-12 h-12 bg-yellow-400/20 rounded-lg flex items-center justify-center group-hover:bg-yellow-400/30 transition-colors">
+                <div className="w-12 h-12 bg-[#ff6b47]/20 rounded-lg flex items-center justify-center group-hover:bg-[#ff6b47]/30 transition-colors">
                   <svg
-                    className="w-6 h-6 text-yellow-400"
+                    className="w-6 h-6 text-[#ff6b47]"
                     fill="currentColor"
                     viewBox="0 0 24 24"
                   >
@@ -190,14 +190,14 @@ export default function Contact() {
                 </div>
                 <div>
                   <div className="text-sm text-gray-400">LinkedIn</div>
-                  <div className="text-yellow-400">Amisha Ranjan</div>
+                  <div className="text-[#ff6b47]">Amisha Ranjan</div>
                 </div>
               </a>
             </div>
           </div>
 
-          <div className="p-6 bg-gradient-to-br from-yellow-400/10 to-transparent border border-yellow-400/20 rounded-xl">
-            <h3 className="text-lg font-semibold text-yellow-400 mb-2">
+          <div className="p-6 bg-gradient-to-br from-[#ff6b47]/10 to-transparent border border-[#ff6b47]/20 rounded-xl">
+            <h3 className="text-lg font-semibold text-[#ff6b47] mb-2">
               Open to Opportunities
             </h3>
             <p className="text-gray-400 text-sm">

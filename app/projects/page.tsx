@@ -52,8 +52,8 @@ export default function Projects() {
               key={category}
               className={`px-6 py-2 rounded-lg font-medium transition-all duration-300 ${
                 category === "All"
-                  ? "bg-yellow-400 text-black"
-                  : "bg-yellow-400/10 border border-yellow-400/30 text-yellow-400 hover:bg-yellow-400/20"
+                  ? "bg-[#ff6b47] text-black"
+                  : "bg-[#ff6b47]/10 border border-[#ff6b47]/30 text-[#ff6b47] hover:bg-[#ff6b47]/20"
               }`}
             >
               {category}
@@ -71,8 +71,8 @@ export default function Projects() {
 
       {/* CTA Section */}
       <div className="text-center pt-8">
-        <div className="p-8 bg-gradient-to-r from-yellow-400/10 to-transparent border border-yellow-400/20 rounded-xl">
-          <h2 className="text-2xl font-bold text-yellow-400 mb-3">
+        <div className="p-8 bg-gradient-to-r from-[#ff6b47]/10 to-transparent border border-[#ff6b47]/20 rounded-xl">
+          <h2 className="text-2xl font-bold text-[#ff6b47] mb-3">
             Interested in collaborating?
           </h2>
           <p className="text-gray-400 mb-6">
@@ -80,7 +80,7 @@ export default function Projects() {
           </p>
           <a
             href="/contact"
-            className="inline-block px-8 py-3 bg-yellow-400 text-black font-semibold rounded-lg hover:bg-yellow-300 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-yellow-400/50"
+            className="inline-block px-8 py-3 bg-[#ff6b47] text-black font-semibold rounded-lg hover:bg-[#ff8566] transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-[#ff6b47]/50"
           >
             Get In Touch
           </a>

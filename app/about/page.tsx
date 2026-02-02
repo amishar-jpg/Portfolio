@@ -16,7 +16,7 @@ export default function About() {
       {/* Main Content */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div className="space-y-6">
-          <div className="relative h-[500px] rounded-xl overflow-hidden border border-yellow-400/20">
+          <div className="relative h-[500px] rounded-xl overflow-hidden border border-[#ff6b47]/20">
             <Image
               src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80"
               alt="Team collaboration"
@@ -29,14 +29,14 @@ export default function About() {
 
         <div className="space-y-6">
           <div className="space-y-4">
-            <h2 className="text-3xl font-bold text-yellow-400">Who I Am</h2>
+            <h2 className="text-3xl font-bold text-[#ff6b47]">Who I Am</h2>
             <p className="text-gray-300 leading-relaxed">
               I am a{" "}
-              <span className="text-yellow-400 font-semibold">
+              <span className="text-[#ff6b47] font-semibold">
                 B.Tech Civil Engineering
               </span>{" "}
               undergraduate at{" "}
-              <span className="text-yellow-400 font-semibold">IIT Roorkee</span>{" "}
+              <span className="text-[#ff6b47] font-semibold">IIT Roorkee</span>{" "}
               with strong interests in data analytics, machine learning, and
               full-stack development.
             </p>
@@ -49,12 +49,12 @@ export default function About() {
           </div>
 
           <div className="grid grid-cols-2 gap-4 pt-4">
-            <div className="p-4 bg-yellow-400/10 border border-yellow-400/20 rounded-lg">
-              <div className="text-3xl font-bold text-yellow-400">4+</div>
+            <div className="p-4 bg-[#ff6b47]/10 border border-[#ff6b47]/20 rounded-lg">
+              <div className="text-3xl font-bold text-[#ff6b47]">4+</div>
               <div className="text-sm text-gray-400">Projects Completed</div>
             </div>
-            <div className="p-4 bg-yellow-400/10 border border-yellow-400/20 rounded-lg">
-              <div className="text-3xl font-bold text-yellow-400">IIT</div>
+            <div className="p-4 bg-[#ff6b47]/10 border border-[#ff6b47]/20 rounded-lg">
+              <div className="text-3xl font-bold text-[#ff6b47]">IIT</div>
               <div className="text-sm text-gray-400">Roorkee Student</div>
             </div>
           </div>
@@ -91,13 +91,13 @@ export default function About() {
           ].map((item, index) => (
             <div
               key={index}
-              className="group flex gap-4 p-6 bg-gradient-to-r from-yellow-400/5 to-transparent border border-yellow-400/20 rounded-lg hover:border-yellow-400/50 hover:from-yellow-400/10 transition-all duration-300"
+              className="group flex gap-4 p-6 bg-gradient-to-r from-[#ff6b47]/5 to-transparent border border-[#ff6b47]/20 rounded-lg hover:border-[#ff6b47]/50 hover:from-[#ff6b47]/10 transition-all duration-300"
             >
               <div className="text-4xl group-hover:scale-110 transition-transform">
                 {item.icon}
               </div>
               <div className="flex-1">
-                <h3 className="text-xl font-semibold text-yellow-400 mb-2">
+                <h3 className="text-xl font-semibold text-[#ff6b47] mb-2">
                   {item.title}
                 </h3>
                 <p className="text-gray-400">{item.desc}</p>
@@ -113,9 +113,9 @@ export default function About() {
           Education
         </h2>
         <div className="max-w-3xl mx-auto">
-          <div className="p-8 bg-gradient-to-br from-yellow-400/10 to-transparent border border-yellow-400/20 rounded-xl">
+          <div className="p-8 bg-gradient-to-br from-[#ff6b47]/10 to-transparent border border-[#ff6b47]/20 rounded-xl">
             <div className="flex items-start gap-6">
-              <div className="relative w-20 h-20 rounded-lg overflow-hidden border-2 border-yellow-400/30">
+              <div className="relative w-20 h-20 rounded-lg overflow-hidden border-2 border-[#ff6b47]/30">
                 <Image
                   src="https://images.unsplash.com/photo-1562774053-701939374585?w=400&q=80"
                   alt="IIT Roorkee"
@@ -124,7 +124,7 @@ export default function About() {
                 />
               </div>
               <div className="flex-1">
-                <h3 className="text-2xl font-bold text-yellow-400">
+                <h3 className="text-2xl font-bold text-[#ff6b47]">
                   IIT Roorkee
                 </h3>
                 <p className="text-lg text-gray-300 mt-1">

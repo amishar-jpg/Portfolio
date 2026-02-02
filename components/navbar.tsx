@@ -15,7 +15,7 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className="sticky top-0 z-50 backdrop-blur-md bg-black/80 border-b border-yellow-400/20">
+    <nav className="sticky top-0 z-50 backdrop-blur-md bg-[#0a1420]/90 border-b border-[#ff6b47]/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
@@ -33,8 +33,8 @@ export default function Navbar() {
                 href={link.href}
                 className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 ${
                   pathname === link.href
-                    ? "bg-yellow-400 text-black"
-                    : "text-gray-300 hover:text-yellow-400 hover:bg-yellow-400/10"
+                    ? "bg-[#ff6b47] text-white"
+                    : "text-gray-300 hover:text-[#ff6b47] hover:bg-[#ff6b47]/10"
                 }`}
               >
                 {link.label}
@@ -45,7 +45,7 @@ export default function Navbar() {
           {/* Mobile menu button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 rounded-lg text-gray-300 hover:text-yellow-400 hover:bg-yellow-400/10 transition-all"
+            className="md:hidden p-2 rounded-lg text-gray-300 hover:text-[#ff6b47] hover:bg-[#ff6b47]/10 transition-all"
             aria-label="Toggle menu"
           >
             <svg
@@ -83,8 +83,8 @@ export default function Navbar() {
                 onClick={() => setIsOpen(false)}
                 className={`block px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                   pathname === link.href
-                    ? "bg-yellow-400 text-black"
-                    : "text-gray-300 hover:text-yellow-400 hover:bg-yellow-400/10"
+                    ? "bg-[#ff6b47] text-white"
+                    : "text-gray-300 hover:text-[#ff6b47] hover:bg-[#ff6b47]/10"
                 }`}
               >
                 {link.label}

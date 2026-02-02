@@ -4,12 +4,12 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-yellow-400/20 bg-black/50 backdrop-blur-sm">
+    <footer className="border-t border-[#ff6b47]/20 bg-black/50 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* About Section */}
           <div>
-            <h3 className="text-lg font-bold text-yellow-400 mb-3">
+            <h3 className="text-lg font-bold text-[#ff6b47] mb-3">
               Amisha Ranjan
             </h3>
             <p className="text-gray-400 text-sm">
@@ -19,31 +19,31 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-lg font-bold text-yellow-400 mb-3">
+            <h3 className="text-lg font-bold text-[#ff6b47] mb-3">
               Quick Links
             </h3>
             <div className="space-y-2 text-sm">
               <a
                 href="/"
-                className="block text-gray-400 hover:text-yellow-400 transition-colors"
+                className="block text-gray-400 hover:text-[#ff6b47] transition-colors"
               >
                 Home
               </a>
               <a
                 href="/about"
-                className="block text-gray-400 hover:text-yellow-400 transition-colors"
+                className="block text-gray-400 hover:text-[#ff6b47] transition-colors"
               >
                 About
               </a>
               <a
                 href="/projects"
-                className="block text-gray-400 hover:text-yellow-400 transition-colors"
+                className="block text-gray-400 hover:text-[#ff6b47] transition-colors"
               >
                 Projects
               </a>
               <a
                 href="/contact"
-                className="block text-gray-400 hover:text-yellow-400 transition-colors"
+                className="block text-gray-400 hover:text-[#ff6b47] transition-colors"
               >
                 Contact
               </a>
@@ -52,13 +52,13 @@ export default function Footer() {
 
           {/* Social Links */}
           <div>
-            <h3 className="text-lg font-bold text-yellow-400 mb-3">Connect</h3>
+            <h3 className="text-lg font-bold text-[#ff6b47] mb-3">Connect</h3>
             <div className="flex space-x-4">
               <a
                 href="https://github.com/amishar-jpg"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-yellow-400 transition-colors"
+                className="text-gray-400 hover:text-[#ff6b47] transition-colors"
                 aria-label="GitHub"
               >
                 <svg
@@ -73,7 +73,7 @@ export default function Footer() {
                 href="https://linkedin.com/in/amisha-ranjan-41816028b"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-yellow-400 transition-colors"
+                className="text-gray-400 hover:text-[#ff6b47] transition-colors"
                 aria-label="LinkedIn"
               >
                 <svg
@@ -86,7 +86,7 @@ export default function Footer() {
               </a>
               <a
                 href="mailto:amisha_r@ce.iitr.ac.in"
-                className="text-gray-400 hover:text-yellow-400 transition-colors"
+                className="text-gray-400 hover:text-[#ff6b47] transition-colors"
                 aria-label="Email"
               >
                 <svg
@@ -110,8 +110,8 @@ export default function Footer() {
         <div className="mt-8 pt-8 border-t border-gray-800 text-center">
           <p className="text-gray-500 text-sm">
             © {currentYear} Amisha Ranjan. Built with{" "}
-            <span className="text-yellow-400">Next.js</span> &{" "}
-            <span className="text-yellow-400">Tailwind CSS</span>
+            <span className="text-[#ff6b47]">Next.js</span> &{" "}
+            <span className="text-[#ff6b47]">Tailwind CSS</span>
           </p>
         </div>
       </div>
